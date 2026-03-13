@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peddy </title>
+
+    <script src="https://kit.fontawesome.com/bcd52d9ec1.js" crossorigin="anonymous"></script>
+    
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.13/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+    <header> 
+        <nav>
+            <div class="navbar bg-base-100 w-11/12 mx-auto">
+                <div class="navbar-start">
+                  <a class="btn btn-ghost text-xl">
+                    <img src="./assets/images/logo.webp" alt="">
+                    Peddy</a>
+                </div>
+                <div class="navbar-center hidden lg:flex">
+                  <ul class="menu menu-horizontal px-1">
+                    <li><a>Home</a></li>
+                    <li>
+                      <a>Shop</a>
+                    </li>
+                    <li><a>Contact</a></li>
+                  </ul>
+                </div>
+                <div class="navbar-end">
+                   <a href="#"><i class="fa-solid fa-user"></i></a>
+                </div>
+              </div>
+        </nav>
+    </header>
+    <main class="w-11/12 mx-auto">
+        <section class="my-5">
+            <div class="space-y-4 text-center mb-10">
+                <h6 class="font-semibold">Bringing Families Together ❤️‍🔥 </h6>
+                <h1 class="text-6xl font-extrabold">Your Path to Adoption <br> Starts Here</h1>
+                <p class="font-medium">Pets are domesticated animals kept for companionship, entertainment, or as part of the family. Common pets include dogs, cats, birds, and small mammals like rabbits and hamsters. They provide emotional support, encourage physical activity, and can enhance social interactions. Caring for pets also teaches responsibility and compassion. Each pet has its own personality and needs, making the bond between them and their owners unique and rewarding.</p>
+                <button class="btn btn-success"><a href="#bestfrd">VIew more</a> </button>
+            </div>
+            <div class="w-4/6 mx-auto">
+                <img src="./assets/images/pet.webp" alt="">
+            </div>
+        </section>
+        <section id="bestfrd">
+            <div class="hero">
+                <div class="hero-content text-center">
+                  <div class="">
+                    <h1 class="text-4xl font-bold">Adopt  Your  Best Friend</h1>
+                    <p class="py-6">
+                      Having a pet best friend fosters companionship, unconditional love, <br>and emotional support. It enhances our well-being, promotes responsibility, and creates joyful memories,<br> enriching both our lives and theirs.
+                    </p>
+                    <div id="categoryBtns">
+                      
+                    </div>
+                  </div>
+                </div>
+              </div>
+        </section>
+        <section>
+            <div>
+                <div class="navbar bg-base-100">
+                    <div class="flex-1">
+                      <h5 class="text-2xl font-bold">Best Deal For you</h5>
+                    </div>
+                    <div class="">
+                      <button class="btn  btn-success">
+                        Sort By Price
+                      </button>
+                    </div>
+                  </div>
+            </div>
+             
+            <div class="flex">
+               <div id="dataloaddiv" class="w-3/4 grid grid-cols-3  gap-5">
+                 
+                  
+               </div>
+               <div id="adoptedAnimalPhoto" class="w-1/4 h-5 my-4 p-5 gap-2 card bg-base-100 shadow-xl grid grid-cols-2">
+                  
+               </div>
+               <!-- Open the modal using ID.showModal() method -->
+               <button id="showTheModal" class="btn hidden" onclick="my_modal.showModal()">open modal</button>
+               <dialog id="my_modal" class="modal">
+                 <div class="modal-box">
+                   <div id="container" class="flex flex-col gap-4">
+                     
+                   </div>
+                   <div class="modal-action ">
+                     <form method="dialog">
+                       
+                       <button class="btn">Close</button>
+                     </form>
+                   </div>
+                 </div>
+               </dialog>
+            </div>
+        </section>
+    </main>
+    
+    
+      <footer class="footer text-base-content p-10">
+        <nav>
+          <div class="footer-title ">
+            <a class="btn btn-ghost text-xl">
+            <img src="./assets/images/logo.webp" alt="">
+            Peddy</a></div>
+            <p class="mb-2">Location: av. Washington 165, NY CA 54003 <br>
+              Phone: +31 85 964 47 25 <br>
+              Email: info@yourdomain.com  <br>
+              Openings hours: 9.00 AM - 5.00 PM
+            </p>
+            <div class="flex gap-2">
+              <i class="fa-brands fa-facebook text-2xl"></i>
+              <i class="fa-brands fa-youtube text-2xl"></i>
+              <i class="fa-brands fa-instagram text-2xl"></i>
+              <i class="fa-solid fa-dice-five text-2xl"></i>
+            </div>
+        </nav>
+        <nav>
+          <h6 class="footer-title">UseFul Links</h6>
+          <a class="link link-hover">Home</a>
+          <a class="link link-hover">About us</a>
+          <a class="link link-hover">Contact</a>
+          <a class="link link-hover">Animal</a>
+        </nav>
+     
+        <form>
+          <h6 class="footer-title">Drop  a Message</h6>
+          <fieldset class="form-control w-80">
+            <label class="label">
+              
+            </label>
+            <div class="join">
+              <input
+                type="text"
+                placeholder="Enter your email"
+                class="input input-bordered join-item" />
+              <button class="btn btn-primary join-item">Subscribe</button>
+            </div>
+          </fieldset>
+        </form>
+      </footer>
+   
+
+    <script src="./js/adopt.js"></script>
+    <script src="./js/api.js"></script>
+</body>
+</html>

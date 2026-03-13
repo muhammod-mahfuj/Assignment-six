@@ -1,0 +1,27 @@
+body{
+    font-family: "Lato", sans-serif;
+}
+#categoryBtns {
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+}
+#categoryBtns button{
+    border-radius: .5rem;
+    font-weight: bold;
+}
+#categoryBtns img{
+    width: 35px;
+}
+.active {
+    background-color: brown;
+    color: #fff;
+}
+#detailsP > P{
+  display: flex;
+  gap:10px;
+}
+.footer {
+    color: white;
+    background-color: #353333;
+}
